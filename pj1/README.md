@@ -1,10 +1,5 @@
 # Fine-Grained Sentiment Analysis on Financial Microblogs
 
-## Team Members
-* b03902089 林良翰
-* b03902093 張庭維
-* b03902065 陳奕先
-
 ## Environments
 * macOS Sierra 10.12.6
 * Python 3.6.2
